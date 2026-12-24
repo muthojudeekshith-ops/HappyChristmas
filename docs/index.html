@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Christmas Magic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="snow" id="snow"></div>
+
+    <!-- SCREEN 1 -->
+    <section class="screen active" id="screen1">
+        <div class="card">
+            <span class="emoji">❄</span>
+            <p class="small">DECEMBER 25</p>
+
+            <h1>Hey, you.</h1>
+
+            <p>
+                I have a little Christmas
+                surprise waiting for you...
+            </p>
+
+            <button onclick="nextScreen(2)">
+                Let's see ✨
+            </button>
+        </div>
+    </section>
+
+    <!-- SCREEN 2 -->
+    <section class="screen" id="screen2">
+        <div class="card">
+            <h2>A little gift for you</h2>
+
+            <div class="gift" id="gift">🎁</div>
+
+            <p>Go on, open it!</p>
+
+            <button onclick="openGift()">
+                Open my gift ♡
+            </button>
+        </div>
+    </section>
+
+    <!-- SCREEN 3 -->
+    <section class="screen" id="screen3">
+        <div class="card">
+            <div class="tree">🎄</div>
+
+            <p class="small">IT'S CHRISTMAS!</p>
+
+            <h1>Merry Christmas</h1>
+
+            <p>My favourite person. ♡</p>
+
+            <button onclick="nextScreen(4)">
+                A little more →
+            </button>
+        </div>
+    </section>
+
+    <!-- SCREEN 4 -->
+    <section class="screen" id="screen4">
+        <div class="card memories">
+
+            <h2>Little moments, big feelings.</h2>
+
+            <div class="photos">
+                <div class="polaroid">
+                    <img src="assets/photo1.jpg" alt="Memory 1">
+                    <span>us ♡</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="assets/photo2.jpg" alt="Memory 2">
+                    <span>my favourite</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="assets/photo3.jpg" alt="Memory 3">
+                    <span>always special</span>
+                </div>
+            </div>
+
+            <p class="message">
+                This Christmas, I just want you to know
+                how grateful I am to have you in my life.
+                You make ordinary days feel a little more magical.
+                I hope your Christmas is filled with happiness,
+                warmth and everything that makes you smile.
+            </p>
+
+            <button onclick="nextScreen(5)">
+                One last thing ♡
+            </button>
+        </div>
+    </section>
+
+    <!-- SCREEN 5 -->
+    <section class="screen" id="screen5">
+        <div class="card">
+            <span class="emoji">♡</span>
+
+            <h1>Thank you for being
+                the sweetest part
+                of my year.
+            </h1>
+
+            <p>Merry Christmas, once again.</p>
+
+            <button onclick="nextScreen(1)">
+                Replay ↻
+            </button>
+        </div>
+    </section>
+
+    <audio id="music" loop>
+        <source src="assets/christmas.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
